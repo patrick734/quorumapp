@@ -12,13 +12,13 @@ export const SITE = {
 
   /** On-chain addresses on Elysium mainnet (chain 99901). Empty = not deployed yet. */
   addresses: {
-    quorum: "" as `0x${string}` | "",
-    feeVault: "" as `0x${string}` | "",
+    quorum: "0xd2F9ADe4344a67C6C35Eac6a7DD6449C393eD1C1" as `0x${string}` | "",
+    feeVault: "0xAeb6Dc1C9CCe4ea62EfbC03FB841c766AbF2e405" as `0x${string}` | "",
     /** The $QUORUM token, once launched on Montra. */
     token: "" as `0x${string}` | "",
   },
   /** Block Quorum was deployed at. */
-  deployBlock: 0,
+  deployBlock: 21634731,
 
   /** ElyNames on Elysium, for typing wallets as name.ely and showing names next to wallets. */
   elyNames: {

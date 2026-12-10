@@ -1,0 +1,11 @@
+{
+  "chainId": 99901,
+  "deployBlock": 21634731,
+  "owner": "0xBf551513eE0B9a801CE99b99F2c4F035b67Ac281",
+  "treasury": "0xBf551513eE0B9a801CE99b99F2c4F035b67Ac281",
+  "createFee": "50000000000000000",
+  "QuorumFeeVault": "0xAeb6Dc1C9CCe4ea62EfbC03FB841c766AbF2e405",
+  "Quorum": "0xd2F9ADe4344a67C6C35Eac6a7DD6449C393eD1C1",
+  "QuorumTreasuryImplementation": "0xd88aA50a21509A5607D70D1A1EB5Ef4563eBd40e",
+  "token": ""
+}
